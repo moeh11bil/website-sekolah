@@ -625,7 +625,7 @@
               <div class="rounded-xl overflow-hidden border border-primary-200 shadow-md bg-white">
                 <img
                   src={imagePreviewUrl}
-                  alt="Image Preview"
+                  alt=""
                   loading="lazy"
                   decoding="async"
                   class="w-full h-48 object-cover"

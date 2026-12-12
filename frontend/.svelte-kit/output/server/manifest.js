@@ -10,7 +10,7 @@ return {
 	assets: new Set(["favicon.svg"]),
 	mimeTypes: {".svg":"image/svg+xml"},
 	_: {
-		client: {"start":"_app/immutable/entry/start.b91d7dd9.js","app":"_app/immutable/entry/app.5a31f7bb.js","imports":["_app/immutable/entry/start.b91d7dd9.js","_app/immutable/chunks/scheduler.4b739552.js","_app/immutable/chunks/singletons.b54e0881.js","_app/immutable/chunks/index.154b07ad.js","_app/immutable/chunks/paths.0ca1db77.js","_app/immutable/entry/app.5a31f7bb.js","_app/immutable/chunks/scheduler.4b739552.js","_app/immutable/chunks/index.476c8476.js"],"stylesheets":[],"fonts":[]},
+		client: {"start":"_app/immutable/entry/start.d55a2b36.js","app":"_app/immutable/entry/app.ec6ac258.js","imports":["_app/immutable/entry/start.d55a2b36.js","_app/immutable/chunks/scheduler.153e9f21.js","_app/immutable/chunks/singletons.d82476c2.js","_app/immutable/chunks/index.dfd29b2d.js","_app/immutable/chunks/paths.15c513b4.js","_app/immutable/entry/app.ec6ac258.js","_app/immutable/chunks/scheduler.153e9f21.js","_app/immutable/chunks/index.f8059ffc.js"],"stylesheets":[],"fonts":[]},
 		nodes: [
 			__memo(() => import('./nodes/0.js')),
 			__memo(() => import('./nodes/1.js')),

@@ -383,8 +383,8 @@
 
 <!-- Confirm Modal -->
 {#if showConfirmModal}
-  <div class="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4" on:click={() => showConfirmModal = false}>
-    <div class="bg-white rounded-xl shadow-2xl w-full max-w-lg" on:click|stopPropagation>
+  <button type="button" class="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4" on:click={(e) => { if (e.target === e.currentTarget) showConfirmModal = false; }}>
+    <div class="bg-white rounded-xl shadow-2xl w-full max-w-lg">
       <div class="p-6 border-b border-gray-200">
         <div class="flex justify-between items-center">
           <h3 class="text-lg font-semibold text-gray-800">Konfirmasi Update</h3>
@@ -424,5 +424,5 @@
         </button>
       </div>
     </div>
-  </div>
+  </button>
 {/if}

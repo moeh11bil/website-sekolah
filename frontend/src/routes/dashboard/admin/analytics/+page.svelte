@@ -332,7 +332,7 @@
         <h2 class="text-xl font-bold text-gray-800">Reset Statistik?</h2>
       </div>
       <p class="text-gray-600 mb-6">
-        Seluruh data kunjungan akan <strong>terhapus permanen</strong> — termasuk angka yang tampil di halaman beranda,
+        Seluruh data kunjungan akan <strong>terhapus permanen</strong>, termasuk angka yang tampil di halaman beranda,
         grafik 14 hari, dan tabel per halaman. Data baru akan mulai dicatat kembali dari nol.
       </p>
       <div class="flex space-x-4">

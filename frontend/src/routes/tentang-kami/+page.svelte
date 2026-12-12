@@ -185,7 +185,7 @@
           <p>Terjadi kesalahan: {error}</p>
         </div>
       </div>
-    {:else}
+    {:else if hasContent()}
       <div class="space-y-12">
         <!-- Gambar (jika ada) -->
         {#if aboutPage?.image_url}
@@ -297,6 +297,13 @@
             </div>
           </div>
           {/if}
+        </div>
+      </div>
+    {:else}
+      <div class="text-center py-16">
+        <div class="bg-primary-50 rounded-2xl p-8 inline-block border border-primary-100">
+          <h2 class="text-2xl font-bold text-primary-800 mb-4">Data Belum Tersedia</h2>
+          <p class="text-gray-600">Informasi tentang sekolah akan segera ditambahkan oleh administrator.</p>
         </div>
       </div>
     {/if}

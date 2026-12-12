@@ -109,7 +109,7 @@ const Sidebar = create_ssr_component(($$result, $$props, $$bindings, slots) => {
                   Layanan Digital</a></li> <li><a href="/dashboard/admin/staff-testimonials" class="${"flex items-center w-full text-left py-2 px-3 rounded-lg truncate " + escape(
     $page.url.pathname === "/dashboard/admin/staff-testimonials" ? "bg-primary-500 text-white shadow-sm" : "hover:bg-primary-50 text-gray-600",
     true
-  ) + " transition-colors duration-200 text-sm"}"><svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+  ) + " transition-colors duration-200 text-sm"}"><svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10H7a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-2M8 10a2 2 0 012-2h1a2 2 0 012 2v2m0 0H8m0 0V8m0 8h8"></path></svg>
                   Testimoni Guru &amp; Stap</a></li></ul>` : ``}</div>  <div class="border-b border-primary-50 lg:border-none pb-2 lg:pb-0"><button class="${"w-full flex items-center justify-between py-2 px-3 rounded-lg " + escape(
     expandedSections.gallery ? "bg-primary-100 text-primary-800" : "text-gray-600 hover:bg-gray-50",
     true

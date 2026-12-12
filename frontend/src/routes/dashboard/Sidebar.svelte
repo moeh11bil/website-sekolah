@@ -114,7 +114,7 @@
             <ul class="mt-1 ml-6 space-y-1 border-l-2 border-primary-200 pl-4 animate-in fade-in slide-in-from-top-2 duration-200">
               <li>
                 <a href="/dashboard/admin/users" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/users' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm font-medium">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
                   </svg>
                   Pengguna
@@ -122,7 +122,7 @@
               </li>
               <li>
                 <a href="/dashboard/admin/categories" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/categories' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm font-medium">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
                   </svg>
                   Kategori
@@ -130,7 +130,7 @@
               </li>
               <li>
                 <a href="/dashboard/admin/update" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/update' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm font-medium">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
                   </svg>
                   Update Aplikasi
@@ -160,7 +160,7 @@
             <ul class="mt-1 ml-6 space-y-1 border-l-2 border-primary-200 pl-4 animate-in fade-in slide-in-from-top-2 duration-200">
               <li>
                 <a href="/dashboard/admin/header" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/header' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                   </svg>
                   Header Beranda
@@ -168,7 +168,7 @@
               </li>
               <li>
                 <a href="/dashboard/admin/about" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/about' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                   Tentang Kami
@@ -176,7 +176,7 @@
               </li>
               <li>
                 <a href="/dashboard/admin/school-info" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/school-info' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9" />
                   </svg>
                   Info Sekolah
@@ -184,7 +184,7 @@
               </li>
               <li>
                 <a href="/dashboard/admin/theme" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/theme' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
                   </svg>
                   Pengaturan Tema
@@ -192,7 +192,7 @@
               </li>
               <li>
                 <a href="/dashboard/admin/quick-links" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/quick-links' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.826L10.242 9.172a4 4 0 015.656 0l4 4a4 4 0 01-5.656 5.656l-1.102 1.101" />
                   </svg>
                   Layanan Digital
@@ -200,8 +200,8 @@
               </li>
               <li>
                 <a href="/dashboard/admin/staff-testimonials" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/staff-testimonials' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 shrink-0 min-w-[20px] min-h-[20px]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2H5a2 2 0 00-2 2z" />
                   </svg>
                   Testimoni Guru & Stap
                 </a>
@@ -230,7 +230,7 @@
             <ul class="mt-1 ml-6 space-y-1 border-l-2 border-primary-200 pl-4 animate-in fade-in slide-in-from-top-2 duration-200">
               <li>
                 <a href="/dashboard/admin/gallery" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/gallery' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
                   </svg>
                   Semua Galeri
@@ -238,7 +238,7 @@
               </li>
               <li>
                 <a href="/dashboard/admin/gallery-pending" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/admin/gallery-pending' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
                   </svg>
                   Menunggu Review
@@ -270,7 +270,7 @@
             <ul class="mt-1 ml-6 space-y-1 border-l-2 border-primary-200 pl-4 animate-in fade-in slide-in-from-top-2 duration-200">
               <li>
                 <a href="/dashboard/posts/create" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/posts/create' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
                   </svg>
                   Tulis Baru
@@ -278,7 +278,7 @@
               </li>
               <li>
                 <a href="/dashboard/posts/my-posts" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/posts/my-posts' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                   </svg>
                   Postingan Saya
@@ -287,7 +287,7 @@
               {#if currentRole === 'admin'}
                 <li>
                   <a href="/dashboard/posts/pending" class="flex items-center w-full text-left py-2 px-3 rounded-lg truncate {$page.url.pathname === '/dashboard/posts/pending' ? 'bg-primary-500 text-white shadow-sm' : 'hover:bg-primary-50 text-gray-600'} transition-colors duration-200 text-sm">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
                     </svg>
                     Persetujuan

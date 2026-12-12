@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { browser } from '$app/environment';
   import { API_URL, getImageUrl } from '$lib/config';
 
   interface Staff {
@@ -44,16 +45,37 @@
   }
 
   let autoplayInterval: ReturnType<typeof setInterval>;
+  let isPaused = false;
+  let prefersReducedMotion = false;
+
+  function togglePause() {
+    isPaused = !isPaused;
+  }
 
   onMount(() => {
-    autoplayInterval = setInterval(() => {
-      if (testimonials.length > 1) {
-        nextSlide();
-      }
-    }, 5000);
+    // Hormati preferensi pengguna: gerakan yang dikurangi
+    let reducedMotionMedia = null;
+    if (browser) {
+      reducedMotionMedia = window.matchMedia('(prefers-reduced-motion: reduce)');
+      prefersReducedMotion = reducedMotionMedia.matches;
+      reducedMotionMedia.addEventListener('change', (e) => {
+        prefersReducedMotion = e.matches;
+      });
+    }
+
+    if (!prefersReducedMotion) {
+      autoplayInterval = setInterval(() => {
+        if (!isPaused && testimonials.length > 1) {
+          nextSlide();
+        }
+      }, 5000);
+    }
 
     return () => {
       if (autoplayInterval) clearInterval(autoplayInterval);
+      if (reducedMotionMedia) {
+        reducedMotionMedia.removeEventListener('change', () => {});
+      }
     };
   });
 </script>
@@ -135,6 +157,26 @@
                 </svg>
               </button>
             {/if}
+
+            <!-- Autoplay Pause Control -->
+            {#if testimonials.length > 1}
+              <button
+                on:click={togglePause}
+                class="mt-4 flex items-center gap-2 text-xs font-medium text-primary-600 hover:text-primary-800 transition-colors"
+                aria-pressed={isPaused}
+                aria-label={isPaused ? 'Putar kembali testimoni' : 'Jeda testimoni'}
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  {#if isPaused}
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  {:else}
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 9v6m4-6v6m7-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  {/if}
+                </svg>
+                <span>{isPaused ? 'Putar kembali' : 'Jeda'}</span>
+              </button>
+            {/if}
           </div>
 
           <!-- Dots Indicator -->
@@ -169,5 +211,13 @@
   
   .animate-fade-in {
     animation: fadeIn 0.5s ease-out forwards;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-fade-in {
+      animation: none;
+      opacity: 1;
+      transform: none;
+    }
   }
 </style>

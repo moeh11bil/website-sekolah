@@ -3,6 +3,6 @@
 export const index = 8;
 let component_cache;
 export const component = async () => component_cache ??= (await import('../entries/pages/dashboard/admin/analytics/_page.svelte.js')).default;
-export const imports = ["_app/immutable/nodes/8.4916ad74.js","_app/immutable/chunks/scheduler.4b739552.js","_app/immutable/chunks/index.476c8476.js","_app/immutable/chunks/each.a77e34e3.js","_app/immutable/chunks/navigation.7fbeb62e.js","_app/immutable/chunks/singletons.b54e0881.js","_app/immutable/chunks/index.154b07ad.js","_app/immutable/chunks/paths.0ca1db77.js","_app/immutable/chunks/config.17003963.js","_app/immutable/chunks/auth.3e4b7cda.js","_app/immutable/chunks/theme.f119a0d8.js","_app/immutable/chunks/toast.485d4e17.js"];
+export const imports = ["_app/immutable/nodes/8.71e22a9c.js","_app/immutable/chunks/scheduler.153e9f21.js","_app/immutable/chunks/index.f8059ffc.js","_app/immutable/chunks/each.ae22d478.js","_app/immutable/chunks/navigation.a5358163.js","_app/immutable/chunks/singletons.d82476c2.js","_app/immutable/chunks/index.dfd29b2d.js","_app/immutable/chunks/paths.15c513b4.js","_app/immutable/chunks/config.17003963.js","_app/immutable/chunks/auth.27c60c4f.js","_app/immutable/chunks/theme.c245dd2d.js","_app/immutable/chunks/toast.519f3ee0.js"];
 export const stylesheets = [];
 export const fonts = [];

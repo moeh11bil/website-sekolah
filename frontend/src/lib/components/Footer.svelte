@@ -125,12 +125,7 @@
             {/if}
           </address>
         {:else}
-          <address class="not-italic text-primary-200">
-            <p>Jl. Pendidikan No. 123</p>
-            <p>Kota Edukatif, Indonesia</p>
-            <p class="mt-2">Telepon: (021) 1234-5678</p>
-            <p>Email: info@sekolahmodern.sch.id</p>
-          </address>
+          <p class="text-primary-200 text-center">Kontak sekolah akan segera tersedia.</p>
         {/if}
       </div>
     </div>

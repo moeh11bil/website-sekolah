@@ -166,7 +166,7 @@
     <!-- Mobile Menu Button -->
     <button 
       on:click={toggleMobileMenu}
-      class="lg:hidden p-2 rounded-md hover:bg-primary-800 focus:outline-none transition-colors"
+      class="lg:hidden p-2 rounded-md hover:bg-primary-800 focus:ring-2 focus:ring-white focus:ring-offset-2 transition-colors"
       aria-label="Toggle menu"
     >
       <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">

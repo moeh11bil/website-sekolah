@@ -158,3 +158,22 @@
 .border-accent-700 { border-color: var(--color-accent-700); }
 .border-accent-800 { border-color: var(--color-accent-800); }
 .border-accent-900 { border-color: var(--color-accent-900); }
+
+/* Base interaction affordances (R-39) — setiap kontrol interaktif menunjukkan
+   bahwa dapat digunakan; kursor tidak dihilangkan tanpa pengganti. */
+button:not(:disabled),
+a[href],
+[role="button"]:not([aria-disabled="true"]),
+[role="tab"],
+[role="switch"]:not([aria-disabled="true"]),
+label,
+select,
+summary {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled="true"],
+[disabled] {
+  cursor: not-allowed;
+}

@@ -994,7 +994,7 @@
 
         <!-- Google Maps Integration -->
         <div class="mb-6">
-          <label class="block text-gray-700 text-sm font-semibold mb-2">Alamat & Lokasi</label>
+          <label for="alamat-input" class="block text-gray-700 text-sm font-semibold mb-2">Alamat & Lokasi</label>
           <div class="space-y-4">
             <div>
               <label for="alamat-input" class="block text-gray-700 text-sm mb-1">Alamat Lengkap</label>
@@ -1009,7 +1009,7 @@
             </div>
 
             <div>
-              <label class="block text-gray-700 text-sm mb-1">Embed Google Maps</label>
+              <label for="maps-embed" class="block text-gray-700 text-sm mb-1">Embed Google Maps</label>
               <textarea
                 id="maps-embed"
                 class="block w-full px-3 pt-3 pb-2 border border-primary-200 rounded-lg shadow-sm focus:ring-primary-500 focus:border-primary-500 sm:text-sm transition-all duration-200 bg-white h-32"
