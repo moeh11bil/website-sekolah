@@ -25,6 +25,10 @@
   let quickLinks: QuickLink[] = [];
   let loading = true;
   let error: string | null = null;
+  let showAllLinks = false;
+  const LINK_LIMIT = 8;
+  $: visibleLinks = showAllLinks ? quickLinks : quickLinks.slice(0, LINK_LIMIT);
+  $: hasMoreLinks = quickLinks.length > LINK_LIMIT;
 
   // Statistik kunjungan (card promosi)
   interface VisitorStats {
@@ -187,26 +191,62 @@
 <!-- Layanan Digital Section -->
 {#if quickLinks.length > 0}
 <section class="mb-12">
-  <div class="text-center mb-10">
-    <h2 class="text-3xl font-bold text-primary-800 font-serif">Layanan Digital</h2>
-    <div class="h-1 w-20 bg-primary-500 mx-auto mt-4 rounded-full"></div>
+  <div class="flex items-end justify-between gap-4 mb-6">
+    <div>
+      <h2 class="text-2xl md:text-3xl font-bold text-primary-800 font-serif">Layanan Digital</h2>
+      <p class="text-sm text-gray-500 mt-2">Akses cepat ke aplikasi dan layanan { $siteName }.</p>
+    </div>
+    <span class="hidden sm:inline-flex items-center text-xs font-medium text-primary-700 bg-primary-50 border border-primary-100 rounded-full px-3 py-1 whitespace-nowrap">
+      {quickLinks.length} layanan
+    </span>
   </div>
-  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-    {#each quickLinks as link}
-      <a href={formatLinkUrl(link.url)} target="_blank" rel="noopener noreferrer" 
-         class="group bg-white p-6 rounded-2xl border border-primary-50 hover:border-primary-300 transition-colors duration-300 flex items-center">
-        <div class="w-14 h-14 bg-primary-100 rounded-xl flex items-center justify-center mr-4 group-hover:bg-primary-500 group-hover:text-white transition-colors duration-300">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+    {#each visibleLinks as link (link.id)}
+      <a
+        href={formatLinkUrl(link.url)}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group flex items-center gap-3 bg-white p-3 md:p-4 rounded-xl border border-gray-200 hover:border-primary-300 hover:bg-primary-50/40 transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-500"
+      >
+        <div class="w-9 h-9 md:w-10 md:h-10 shrink-0 bg-primary-100 text-primary-700 rounded-lg flex items-center justify-center group-hover:bg-primary-600 group-hover:text-white transition-colors duration-200">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 md:h-5 md:w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
           </svg>
         </div>
-        <div>
-          <h3 class="font-bold text-primary-800 group-hover:text-primary-600 transition-colors">{link.title}</h3>
-          <p class="text-sm text-gray-500">Klik untuk membuka layanan </p>
+        <div class="min-w-0 flex-1">
+          <h3 class="text-sm md:text-base font-semibold text-gray-800 group-hover:text-primary-700 transition-colors leading-snug line-clamp-2">{link.title}</h3>
+          <p class="hidden sm:block text-xs text-gray-500 mt-0.5">Buka layanan</p>
         </div>
+        <svg xmlns="http://www.w3.org/2000/svg" class="hidden sm:block h-4 w-4 text-gray-300 group-hover:text-primary-500 shrink-0 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        </svg>
       </a>
     {/each}
   </div>
+
+  {#if hasMoreLinks}
+    <div class="mt-5 text-center">
+      <button
+        type="button"
+        on:click={() => (showAllLinks = !showAllLinks)}
+        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-primary-200 bg-white text-primary-700 text-sm font-medium hover:bg-primary-50 hover:border-primary-300 transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-500"
+        aria-expanded={showAllLinks}
+      >
+        {#if showAllLinks}
+          Sembunyikan
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+          </svg>
+        {:else}
+          Lihat semua layanan ({quickLinks.length})
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        {/if}
+      </button>
+    </div>
+  {/if}
 </section>
 {/if}
 
